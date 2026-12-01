@@ -1,0 +1,8 @@
+{
+  "name": "next-frontend-architecture",
+  "version": "0.1.0",
+  "description": "Architecture rules for React + Next.js + TypeScript frontends: thin route shells, one module per feature, a platform layer for transport and session, generated API types, four-state read hooks, copy modules, stubbed browser tests, and boundary lint.",
+  "author": { "name": "hmon" },
+  "license": "MIT",
+  "keywords": ["react", "nextjs", "typescript", "architecture", "nx", "monorepo", "eslint", "boundaries"]
+}

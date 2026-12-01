@@ -1,0 +1,16 @@
+{
+  "name": "next-frontend-architecture",
+  "owner": {
+    "name": "hmon"
+  },
+  "plugins": [
+    {
+      "name": "next-frontend-architecture",
+      "source": "./",
+      "description": "Architecture rules for React + Next.js + TypeScript frontends."
+    }
+  ],
+  "metadata": {
+    "description": "Frontend architecture skill for Claude Code"
+  }
+}
